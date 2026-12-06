@@ -16,4 +16,4 @@ jobs:
     # Don't run the cron job on forks.
     if: ${{ github.event.repository.fork == false }}
 
-    uses: ./.github/workflows/reusable-qa-checks.yml
+    uses: $/.github/workflows/reusable-qa-checks.yml
