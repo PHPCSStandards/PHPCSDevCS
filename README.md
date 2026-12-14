@@ -1,5 +1,7 @@
 # PHPCSDevCS for developers of PHP_CodeSniffer sniffs
 
+<div aria-hidden="true">
+
 [![Latest Stable Version](https://img.shields.io/packagist/v/phpcsstandards/phpcsdevcs?label=stable)][phpcsdevcs-packagist]
 [![Release Date of the Latest Version](https://img.shields.io/github/release-date/PHPCSStandards/PHPCSDevCS.svg?maxAge=1800)](https://github.com/PHPCSStandards/PHPCSDevCS/releases)
 :construction:
@@ -11,6 +13,7 @@
 [![License: LGPLv3](https://img.shields.io/github/license/PHPCSStandards/PHPCSDevCS)](https://github.com/PHPCSStandards/PHPCSDevCS/blob/main/LICENSE)
 ![Awesome](https://img.shields.io/badge/awesome%3F-yes!-brightgreen.svg)
 
+</div>
 
 This is an external ruleset for [PHP CodeSniffer][phpcs-gh] intended for use by sniff developers.
 
